@@ -1,0 +1,50 @@
+* {
+    font-family: verdana;
+}
+body {
+    background-color: #F0EAE2;
+}
+header, footer {
+    background: url(cegla.jpg);
+    color: white;
+    height: 60px;
+    text-align: center;
+}
+nav {
+    background-color: #824555;
+    height: 60px;
+}
+aside {
+    width: 20%;
+    height: 560px;
+    text-align: right;
+    overflow: hidden;
+}
+aside img {
+    width: 100%;
+}
+section {
+    width: 40%;
+    width: 500px;
+    overflow: auto;
+}
+h2 {
+    text-align: center;
+}
+a {
+    color: #F0EAE2;
+    padding-left: 100px;
+    font-size: 180%;
+}
+a:hover {
+    color: white;
+}
+.sectionbloki {
+    display: flex;
+}
+main {
+    display: flex;
+}
+.srodek1 {
+    width: 80%;
+}
